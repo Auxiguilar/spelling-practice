@@ -10,4 +10,4 @@ wheels/
 .venv
 
 # Generated files
-practice_words.txt
+cached_lines.json
